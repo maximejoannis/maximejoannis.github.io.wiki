@@ -59,4 +59,3 @@ Ce Wiki a pour but de :
 ---
 
 ✨ *“La qualité logicielle n’est pas une option, c’est un engagement.”*  
-
